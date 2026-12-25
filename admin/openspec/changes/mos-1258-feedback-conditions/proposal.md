@@ -32,6 +32,6 @@
 
 Редактор условий, metadata validation и расширение общего search реестра.
 
-Зависимости: [MOS-1249](../mos-1249-feedback-api/proposal.md); [MOS-1250](../archive/2026-10-20-mos-1250-feedback-registry/proposal.md)
+Зависимости: [MOS-1249](../archive/2026-10-16-mos-1249-feedback-api/proposal.md); [MOS-1250](../archive/2026-10-20-mos-1250-feedback-registry/proposal.md)
 
 Граница: UI по прототипу, операции по API, неподдержанное отложено. Исполнение правил и сбор реальных ответов пользователей не входят. Новые зависимости не требуются без отдельного обоснования. Это planning change: код приложения и Jira при разделении не меняются.

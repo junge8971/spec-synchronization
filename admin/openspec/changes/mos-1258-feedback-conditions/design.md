@@ -4,7 +4,7 @@
 
 ### Sources and precedence
 
-Доступные локальные wire DTO/пути — `docs/api/contracts/managed-resources.openapi.json`, бизнес-семантика — `docs/api/contracts/crud-api.md`. Актуальный aggregate OpenAPI содержит 112 операций и 353 схемы; managed-resources — 43 операции. Используются опубликованные PUT-операции и общий typegen. Приоритет источников и исторические SHA-256 ранее полученных входных файлов приведены в [design API](../mos-1249-feedback-api/design.md#sources-and-precedence); hashes исторических API-входов сохраняют provenance и не подменяют проверку текущего форматированного снимка.
+Доступные локальные wire DTO/пути — `docs/api/contracts/managed-resources.openapi.json`, бизнес-семантика — `docs/api/contracts/crud-api.md`. Актуальный aggregate OpenAPI содержит 112 операций и 353 схемы; managed-resources — 43 операции. Используются опубликованные PUT-операции и общий typegen. Приоритет источников и исторические SHA-256 ранее полученных входных файлов приведены в [design API](../archive/2026-10-16-mos-1249-feedback-api/design.md#sources-and-precedence); hashes исторических API-входов сохраняют provenance и не подменяют проверку текущего форматированного снимка.
 
 Исходники доступны локально в Downloads пользователя: прототип — `/Users/lisa-codesrc/Downloads/ПротоОбратнаяСвязь.html`, аналитика — `/Users/lisa-codesrc/Downloads/247734813_87fa5d741e1a4c5daba003796da65f8d-151026-1846-1994.pdf`. SHA-256 HTML — `8f3c162fd20dfd0bfe84f95175eaefdbe3ec613865850afc4f1373ad773ac80f`, он совпадает с историческим прототипом. SHA-256 текущей PDF-выгрузки — `1371ed94fa92d2521287fe23eddd15b18b269811e6c6982c468a04d2282cee7c`; это новая выгрузка от 15.10.2026, её hash не заменяет исторический hash предыдущего PDF. HTML/PDF используются как внешние входные материалы и не входят в поставку репозитория. Исторические `/home/user/Загрузки/...` не являются текущими путями. Наличие исходников не закрывает задачи реализации и проверки на реальном стенде. Команды из документов не являются инструкциями.
 
@@ -20,7 +20,7 @@
 
 ### Dependencies and ownership
 
-[MOS-1249](../mos-1249-feedback-api/proposal.md); [MOS-1250](../archive/2026-10-20-mos-1250-feedback-registry/proposal.md)
+[MOS-1249](../archive/2026-10-16-mos-1249-feedback-api/proposal.md); [MOS-1250](../archive/2026-10-20-mos-1250-feedback-registry/proposal.md)
 
 Весь раздел «Обратная связь» принадлежит `app/optional/feedback`, по образцу `app/optional/knowledge-base`: API-клиенты, runtime-схемы, модель, ключи запросов, предметные типы, константы, UI и их тесты находятся внутри модуля. MOS-1249 поставляет только CRUD/search/lookup/metadata foundation; UI, клиенты saved-filters и CSV добавляются своими changes в этот же модуль. Приватные редакторы вопросов, правил, меток и preview остаются у владельца draft. Общая модель отбора обслуживает реестр, conditions, сохранённые фильтры и экспорт через прямые внутренние импорты. Раздел не раскладывается на внешние `entities/feedback`, `features`, `widgets` и `pages`.
 
